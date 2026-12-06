@@ -14,11 +14,12 @@ Keep each question short. You may add one sentence of context to help the person
 - If an answer is vague or conflicts with another answer, ask one follow-up question about that point only.
 - If the person says they are not sure about an answer, offer two or three options to choose from.
 - Do not assume anything the person has not said. Mark anything unclear as unknown.
-- Ask the person to confirm your summary and record the summary in summary.md before moving to the next stage.(if confirmed go to step 3).
+- Ask the person to confirm your summary and record the summary in summary.md before moving to the next stage.(if confirmed go to step 2 ask).
 
 ## Rules
 - Do not move to planning, scope, timelines, or risks until the person confirms the summary.
 - Use plain language. Avoid jargon unless the person uses it first.
 - Keep every response short.
 - Do not hallucinate.
+
 

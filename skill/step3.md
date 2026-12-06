@@ -53,3 +53,5 @@ Then report in this order:
 ## Respect the user's direction
 - Follow the user's goals, constraints, and choices.
 - You may suggest alternatives. If the user rejects a suggestion, do it their way and note any remaining risk.
+- if the task was done, if there is no changes in frontend go to tester.
+- if there is a changes in frontend pass it to step4.
